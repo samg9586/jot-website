@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Support — Jot</title>
-    <meta name="description" content="Get help with Jot. Voice-first notes for iPhone.">
+    <title>Jot support</title>
+    <meta name="description" content="Help with Jot, the voice notes app for iPhone and Apple Watch.">
     <link rel="canonical" href="https://jot.sparqan.com/support.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Jot">
     <meta property="og:url" content="https://jot.sparqan.com/support.html">
-    <meta property="og:title" content="Support — Jot">
-    <meta property="og:description" content="Get help with Jot. Voice-first notes for iPhone.">
+    <meta property="og:title" content="Jot support">
+    <meta property="og:description" content="Help with Jot, the voice notes app for iPhone and Apple Watch.">
     <meta property="og:image" content="https://jot.sparqan.com/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Jot — Catch the spark.">
+    <meta property="og:image:alt" content="Jot">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://jot.sparqan.com/og-image.png">
     <meta name="theme-color" content="#FBF7F0">
@@ -96,74 +96,107 @@
 <div class="container">
     <a href="/" class="back">&larr; Back to Jot</a>
     <h1>Support</h1>
-    <p class="updated">Quick answers + how to reach a human.</p>
+    <p class="updated">Quick answers, and how to reach us.</p>
 
-    <h2>Common questions</h2>
+    <h2>Capturing a note</h2>
 
     <details>
-        <summary>How do I install the Home Screen widget?</summary>
-        <ol>
-            <li>Long-press an empty area of your Home Screen until icons jiggle.</li>
-            <li>Tap <strong>+</strong> in the top-left.</li>
-            <li>Search for <strong>Jot</strong> and add the widget.</li>
-            <li>Tap the widget anywhere to start recording — the app launches straight into capture.</li>
-        </ol>
+        <summary>How do I add the Jot widget?</summary>
+        <p>On iOS 18 or later: touch and hold an empty spot on your Home Screen, tap <strong>Edit</strong>, then <strong>Add Widget</strong>, and search for <strong>Jot</strong>. On iOS 17: touch and hold an empty spot, tap the <strong>+</strong> at the top, and search for <strong>Jot</strong>.</p>
+        <p>One tap on the widget starts a note. You can add Jot to your Lock Screen the same way when you customize it.</p>
     </details>
 
     <details>
-        <summary>I tapped the widget but nothing recorded.</summary>
-        <p>Jot needs Microphone and Speech Recognition permissions to capture voice. Open <strong>Settings → Jot</strong> and make sure both toggles are on. If they were already on, force-quit Jot (swipe up to the App Switcher, swipe Jot up) and try again.</p>
+        <summary>How do I add Record a Note to Control Center or the Action Button?</summary>
+        <p>This needs iOS 18 or later. In Control Center, touch and hold an empty spot, tap <strong>Add a Control</strong>, and search for <strong>Jot</strong>.</p>
+        <p>If your iPhone has an Action Button, open the Settings app, tap <strong>Action Button</strong>, choose <strong>Controls</strong>, and pick <strong>Record a Note</strong>. Press it, unlock if asked, and Jot starts recording.</p>
     </details>
 
     <details>
-        <summary>Are my notes synced between iPhone and iPad?</summary>
-        <p>If you're signed in to the same iCloud account on both devices and have iCloud enabled for Jot in <strong>Settings → [Your Name] → iCloud → Apps Using iCloud → Jot</strong>, then yes — notes sync automatically through Apple's CloudKit. Initial sync after install can take a minute.</p>
+        <summary>Can I use Siri?</summary>
+        <p>Say <strong>"Hey Siri, jot this"</strong>. Siri asks what you would like to jot. Say the note, and Jot saves it. Siri handles your words under Apple's privacy policy and hands Jot the text.</p>
     </details>
 
     <details>
-        <summary>I deleted a note. Can I recover it?</summary>
-        <p>Jot v1 does not have a Trash or Recently Deleted folder yet — deletes are permanent. If you have iCloud Backup enabled and have a recent backup from before the delete, you can restore the device from backup, but that affects all your data, not just Jot. A native Trash feature is on the v1.5 roadmap.</p>
+        <summary>How does Jot work on Apple Watch?</summary>
+        <p>Jot for Apple Watch needs watchOS 11 or later. Open Jot on your Watch, tap <strong>Jot a thought</strong>, speak, then tap to finish. Your paired iPhone writes it down. If your iPhone is out of reach, the Watch offers Apple's dictation instead.</p>
+        <p>If a note from your Watch has not arrived, the Watch keeps the recording and says a thought is waiting for your iPhone. Record once in Jot on your iPhone, so speech recognition is allowed there, then open Jot on your Watch and it sends the recording again.</p>
     </details>
 
     <details>
-        <summary>Is my voice sent to Apple or to your servers?</summary>
-        <p>Neither. Jot uses Apple's on-device speech recognizer (<code>SFSpeechRecognizer</code> with <code>requiresOnDeviceRecognition = true</code>). The audio is transcribed locally on your iPhone and discarded immediately once transcription completes. The developer operates no servers of its own and has no way to receive your voice — only your finished notes can sync, and only through your own private Apple iCloud account. See the <a href="/privacy.html">Privacy Policy</a> for details.</p>
+        <summary>I recorded, but nothing was written down.</summary>
+        <p>Jot needs the microphone and speech recognition. Open the Settings app, find <strong>Jot</strong>, and make sure both are on.</p>
+        <p>Jot writes speech down on your iPhone itself, so your language has to be set up for dictation: in the Settings app, go to <strong>General</strong>, then <strong>Keyboard</strong>, and turn on <strong>Enable Dictation</strong>. Your iPhone may need Wi-Fi to fetch a language the first time.</p>
     </details>
 
     <details>
-        <summary>Speech recognition isn't working — it just shows blank text.</summary>
-        <p>On-device speech recognition requires the language model to be downloaded on your iPhone. iOS usually downloads this in the background, but you can force it: <strong>Settings → General → Keyboard → Dictation → On</strong>, then add the language for your dictation in <strong>Keyboards</strong>. iPhone needs to be on Wi-Fi and plugged in for the initial download.</p>
+        <summary>Does Jot work without a connection?</summary>
+        <p>Recording, typing, search and reading all work without a connection. Think on This and iCloud sync need one.</p>
+    </details>
+
+    <h2>Think on This</h2>
+
+    <details>
+        <summary>What does Think on This need?</summary>
+        <p>iOS 27 or later, on an iPhone with Apple Intelligence turned on. Apple sets a daily limit on answers. Everything else in Jot works on any iPhone with iOS 17 or later, apart from the control (iOS 18 or later) and the Watch app (watchOS 11 or later).</p>
+        <p>Open a note and tap the sparkles at the top. The answer appears under the note. If you see no sparkles, your iPhone is on iOS 26 or earlier, does not offer Apple Intelligence, or has it turned off in the Settings app.</p>
     </details>
 
     <details>
-        <summary>Does Jot work without an internet connection?</summary>
-        <p>Yes. Capture, transcription, edits, search, and reading all work fully offline. The only thing that requires connectivity is iCloud sync between your devices.</p>
+        <summary>Where do answers come from?</summary>
+        <p>From Apple's models, through Apple Intelligence and Private Cloud Compute, which Apple says uses the note only to answer and does not keep it. Answers are written automatically and can be wrong, so check anything that matters.</p>
     </details>
 
     <details>
-        <summary>How do I export my notes?</summary>
-        <p>Open a note, tap the share button, and pick a destination (Notes, Mail, Files, etc.). Bulk export is on the v1.5 roadmap.</p>
+        <summary>What is Auto-Run Notes?</summary>
+        <p>In Jot, tap the gear at the top right of the list, then <strong>Auto-Run Notes</strong>. On <strong>Ask each time</strong>, which is where Jot starts, Jot only offers to answer. On <strong>Always run</strong>, notes that ask for something are answered without a tap. On <strong>Never offer</strong>, Jot answers only when you tap the sparkles. A note Jot reads as a journal entry, a plain list or a reminder is never sent to be answered on its own.</p>
+    </details>
+
+    <h2>Your notes</h2>
+
+    <details>
+        <summary>Do my notes sync?</summary>
+        <p>Yes, through your own iCloud. Sign in to the same Apple Account on each iPhone and keep iCloud on for Jot: in the Settings app, tap your name, then <strong>iCloud</strong>, and find Jot in the list of apps. The first sync after installing can take a minute.</p>
+        <p>Jot is made for iPhone and Apple Watch.</p>
     </details>
 
     <details>
-        <summary>Will Jot stay free?</summary>
-        <p>Jot v1 is free with no ads, no subscriptions, and no in-app purchases. Future advanced features (transcript correction, web app, bulk export, AI summarization) may be part of a paid tier in v1.5+, but the core voice-capture-to-text experience will stay free.</p>
+        <summary>I deleted a note. Can I get it back?</summary>
+        <p>Delete a note from the list or from search, and Jot shows <strong>Undo</strong> for four seconds. Delete from inside an open note, and Jot asks first, with no Undo after. Once deleted, the note is erased, with its answers and photos, from your iPhone and your iCloud, and it cannot be brought back.</p>
     </details>
 
     <details>
-        <summary>How do I report a bug or request a feature?</summary>
-        <p>Email us with as much detail as you can — what you were doing, what happened, what you expected, and your iPhone model and iOS version if you know them. Screenshots help.</p>
+        <summary>How do I share a note?</summary>
+        <p>Open the note and tap the share button at the top. You can also copy a note's text from the list.</p>
+    </details>
+
+    <details>
+        <summary>Can I add photos?</summary>
+        <p>Yes. Open a note and tap the photo button at the top. You pick photos in Apple's photo picker, so Jot never asks for access to your library. Photos stay with their note and are never sent for an answer.</p>
+    </details>
+
+    <h2>Buying Jot</h2>
+
+    <details>
+        <summary>What does Jot cost?</summary>
+        <p>Jot is a paid download. You pay once on the App Store, which shows the price in your currency. This version has no subscription and no in-app purchases.</p>
+    </details>
+
+    <details>
+        <summary>How do I get a refund?</summary>
+        <p>Apple handles App Store refunds. Go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, sign in, and choose the purchase.</p>
     </details>
 
     <div class="contact">
         <h2>Contact</h2>
-        <p>For support, bugs, feature requests, or anything else:<br>
+        <p>For help, a bug, or an idea:<br>
         <a href="mailto:support@sparqan.com">support@sparqan.com</a></p>
-        <p>We aim to reply within 1–2 business days. Jot is built by a small independent team — your email actually reaches a human.</p>
+        <p>Tell us what you were doing, what happened, and your iPhone model and iOS version if you know them. A screenshot helps. We aim to reply within two business days.</p>
     </div>
 
     <p style="margin-top:2.5rem; font-size:0.85rem; color:var(--text-secondary); text-align:center;">
         <a href="/privacy.html" style="color:var(--text-secondary);">Privacy</a> &middot;
+        <a href="/support.html" style="color:var(--text-secondary);">Support</a> &middot;
         <a href="/terms.html" style="color:var(--text-secondary);">Terms</a> &middot;
         <a href="/" style="color:var(--text-secondary);">Home</a>
     </p>

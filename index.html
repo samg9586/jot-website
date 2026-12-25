@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jot — notes that do the work</title>
-<meta name="description" content="Jot is a voice-first notes app with a calm intelligence layer. Speak a thought, it's captured on-device — then Jot reads the note's intent and does the work. Early access soon.">
+<title>Jot: voice notes and answers</title>
+<meta name="description" content="Jot keeps a thought the moment you have it, and answers it when you ask. Voice notes for iPhone and Apple Watch. Pay once. No account, no subscription.">
+<link rel="canonical" href="https://jot.sparqan.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jot">
+<meta property="og:url" content="https://jot.sparqan.com/">
+<meta property="og:title" content="Jot: voice notes and answers">
+<meta property="og:description" content="Say it. Keep it. Think on it. Voice notes for iPhone and Apple Watch. No account, no subscription.">
+<meta property="og:image" content="https://jot.sparqan.com/og-image.png">
+<meta property="og:image:alt" content="Jot">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0a08">
 <style>
 /* ============ tokens ============ */
@@ -393,20 +402,29 @@ footer.site .foot-links a:hover{color:var(--text)}
   .result .result-title,.result .result-line{opacity:1;transform:none;transition:none}
 }
 </style>
+<style>
+/* 1.0 rewrite: the closing button sat left of centre (its hidden note shared the line);
+   a second paragraph in an act had no gap; the stage keeps one height across demos. */
+.fin .ea-note{display:block}
+.fin .ea-note p{display:inline-block}
+.act-copy p.more{margin-top:12px}
+.result{min-height:176px}
+.sec-head .route-fine{max-width:46em}
+</style>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
 
 <header class="site">
   <nav class="nav" aria-label="primary">
-    <a class="brand" href="#top" aria-label="jot — home"><span class="dot" aria-hidden="true"></span>jot</a>
+    <a class="brand" href="#top" aria-label="jot, home"><span class="dot" aria-hidden="true"></span>jot</a>
     <div class="nav-links">
       <a href="#capture">capture</a>
-      <a href="#intelligence">intelligence</a>
+      <a href="#think">think on this</a>
       <a href="#privacy">privacy</a>
-      <a href="#pricing">pricing</a>
+      <a href="#price">price</a>
     </div>
-    <button class="btn btn-amber btn-sm ea-btn" type="button">get early access</button>
+    <button class="btn btn-amber btn-sm ea-btn" type="button">coming to the app store</button>
   </nav>
 </header>
 
@@ -418,28 +436,27 @@ footer.site .foot-links a:hover{color:var(--text)}
     <div class="halo halo-b" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>for iphone + apple watch · early access soon</p>
-        <h1 id="hero-h" class="rv rv-d1">notes that <em>do the work</em></h1>
-        <p class="lede rv rv-d2">speak a thought at the speed you think it. jot keeps it on-device — then reads the note's intent and acts. no prompts, no chat panel. one quiet dot, then the result.</p>
+        <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>for iphone + apple watch · coming to the app store</p>
+        <h1 id="hero-h" class="rv rv-d1">say it. keep it. <em>think on it.</em></h1>
+        <p class="lede rv rv-d2">speak a thought and it is saved. on iOS 27 or later with apple intelligence turned on, tap think on this and apple's models answer it. pay once. no account, no subscription.</p>
         <div class="hero-ctas rv rv-d3">
-          <button class="btn btn-amber ea-btn" type="button">get early access</button>
-          <a class="btn btn-ghost" href="#intelligence">see how it thinks</a>
+          <button class="btn btn-amber ea-btn" type="button">coming to the app store</button>
+          <a class="btn btn-ghost" href="#think">see how it thinks</a>
         </div>
         <div class="ea-note" role="status">
-          <p>testflight invites open soon. no form yet — that wouldn't be very jot. check back here.</p>
+          <p>jot is on its way to the app store. the download link will be here the day it opens.</p>
         </div>
         <div class="hero-foot rv rv-d3">
-          <span><i></i>audio never stored</span>
-          <span><i></i>notes stay on your device</span>
+          <span><i></i>no account</span>
+          <span><i></i>pay once</span>
           <span><i></i>iphone + apple watch</span>
         </div>
       </div>
-
       <div class="rv rv-d2">
-        <div class="stage" id="stage" aria-label="demo: a spoken note becomes a finished result">
+        <div class="stage" id="stage" aria-label="demo: a spoken note is written down, then answered">
           <div class="stage-head">
             <span class="live"><span class="rec" id="rec" aria-hidden="true"></span><b id="stage-state">listening</b></span>
-            <span id="stage-count">01 / 03</span>
+            <span id="stage-count">01 / 02</span>
           </div>
           <canvas id="wave" height="96" aria-hidden="true"></canvas>
           <div class="typed-row"><span id="typed"></span><span class="caret" id="caret" aria-hidden="true"></span></div>
@@ -451,7 +468,8 @@ footer.site .foot-links a:hover{color:var(--text)}
             <div class="result-line"><span class="n" aria-hidden="true"></span><span id="r3"></span></div>
           </div>
         </div>
-        <p class="stage-caption">voice → text → intent → work. that's the whole interface.</p>
+        <p class="stage-caption">say it. jot writes it down. tap think on this, and it answers.</p>
+        <p class="stage-caption">sample notes, and the start of the answers apple's models gave them. answers need iOS 27 or later with apple intelligence turned on.</p>
       </div>
     </div>
   </section>
@@ -460,9 +478,9 @@ footer.site .foot-links a:hover{color:var(--text)}
   <section class="sec" id="capture" aria-labelledby="capture-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>first, the capture</p>
-        <h2 id="capture-h" class="rv rv-d1">thought at the <em>speed of voice</em></h2>
-        <p class="lede rv rv-d2">a note is only useful if it costs nothing to make. jot removes every step between having a thought and keeping it.</p>
+        <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>first, say it</p>
+        <h2 id="capture-h" class="rv rv-d1">a thought, kept <em>the moment you have it</em></h2>
+        <p class="lede rv rv-d2">a note is only useful if it is quick to make. jot takes the steps out between having a thought and keeping it.</p>
       </div>
       <div class="cap-grid rv">
         <div class="cap">
@@ -470,150 +488,144 @@ footer.site .foot-links a:hover{color:var(--text)}
             <svg width="30" height="30" viewBox="0 0 30 30"><rect class="g-stroke" x="4" y="4" width="22" height="22" rx="6"/><circle class="g-fill" cx="15" cy="15" r="4"/></svg>
           </div>
           <h3>the widget is the front door</h3>
-          <p>one tap from the home screen to a live recording orb. speak, stop, done — the thought is kept before it can slip.</p>
+          <p>tap the jot widget on your home screen or lock screen and speak. the note is saved when you stop.</p>
         </div>
         <div class="cap">
           <div class="glyph" aria-hidden="true">
             <svg width="34" height="30" viewBox="0 0 34 30"><path class="g-stroke" d="M4 15h3l3-8 4 16 4-12 3 4h9"/></svg>
           </div>
-          <h3>on-device transcription</h3>
-          <p>speech becomes text on your iphone. the audio is discarded the moment it becomes words — it is never stored, anywhere.</p>
-          <p class="fine">audio kept: 0 seconds</p>
+          <h3>written down on your iphone</h3>
+          <p>when you record in jot, speech turns into text on your iphone, and your audio never leaves it.</p>
+          <p class="fine">jot keeps no audio once a note is saved</p>
         </div>
         <div class="cap">
           <div class="glyph" aria-hidden="true">
             <svg width="24" height="32" viewBox="0 0 24 32"><rect class="g-stroke" x="5" y="8" width="14" height="16" rx="4"/><path class="g-stroke" d="M8 8V5m8 3V5M8 27v-3m8 3v-3"/></svg>
           </div>
-          <h3>apple watch, both ways</h3>
-          <p>capture a thought from the wrist mid-walk. later, a finished result lands right back there — glanceable, done.</p>
+          <h3>from your wrist</h3>
+          <p>catch a thought on apple watch, with watchOS 11 or later. your iphone writes it down.</p>
+        </div>
+        <div class="cap">
+          <div class="glyph" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30"><circle class="g-stroke" cx="15" cy="15" r="10"/><circle class="g-fill" cx="15" cy="15" r="4"/></svg>
+          </div>
+          <h3>one press away</h3>
+          <p>on iOS 18 or later, add record a note to control center, or to the action button if your iphone has one.</p>
         </div>
         <div class="cap">
           <div class="glyph" aria-hidden="true">
             <svg width="30" height="30" viewBox="0 0 30 30"><path class="g-stroke" d="M6 22c6 2 12 2 18-1M6 15c6 2 12 2 18-1M6 8c6 2 12 2 18-1"/></svg>
           </div>
-          <h3>rewrite, offline</h3>
-          <p>turn a spoken ramble into clean prose with one tap — on-device, so it works on a plane, on a trail, anywhere.</p>
+          <h3>hey siri, jot this</h3>
+          <p>say &ldquo;hey siri, jot this&rdquo;, then give siri the note when it asks.</p>
         </div>
         <div class="cap">
           <div class="glyph" aria-hidden="true">
             <svg width="30" height="30" viewBox="0 0 30 30"><path class="g-stroke" d="M5 7h20M5 13h14M5 19h20M5 25h10"/></svg>
           </div>
-          <h3>formatting &amp; photos</h3>
-          <p>headers, lists, images — there when a note needs more than words, invisible when it doesn't.</p>
-        </div>
-        <div class="cap">
-          <div class="glyph" aria-hidden="true">
-            <svg width="28" height="30" viewBox="0 0 28 30"><path class="g-stroke" d="M14 4l9 5v7c0 6-4 9-9 10-5-1-9-4-9-10V9z"/></svg>
-          </div>
-          <h3>local-first, by design</h3>
-          <p>your notes live on your device — no cloud library, no account, until the first time you ask for intelligence.</p>
+          <h3>or type</h3>
+          <p>tap the pencil and type. tap done, and the note is saved.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= INTELLIGENCE ================= -->
-  <section class="sec sec-alt" id="intelligence" aria-labelledby="intel-h">
+  <!-- ================= THINK ON THIS ================= -->
+  <section class="sec sec-alt" id="think" aria-labelledby="think-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>then, the intelligence</p>
-        <h2 id="intel-h" class="rv rv-d1">the note <em>reads its own intent</em> — and acts</h2>
-        <p class="lede rv rv-d2">most ai notes apps want you to chat with your notes. jot does the opposite. you write a note the way you always have; jot figures out what kind of note it is and does the work.</p>
+        <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>then, think on it</p>
+        <h2 id="think-h" class="rv rv-d1">it answers <em>what the note asks</em></h2>
+        <p class="lede rv rv-d2">no chat window to fill, no prompt to write. write a note the way you always have. when you want more from it, tap think on this.</p>
+        <p class="route-fine rv rv-d2">think on this needs iOS 27 or later on an iphone with apple intelligence turned on, and apple sets a daily limit on answers. everything else works on any iphone with iOS 17 or later, unless a line on this page names a newer version.</p>
       </div>
 
       <div class="acts">
-        <!-- act 1: capture -->
+
+        <!-- act 1: write -->
         <div class="act rv">
           <div class="act-copy">
-            <p class="step">act 01 — capture</p>
+            <p class="step">act 01 · write</p>
             <h3>you just write</h3>
-            <p>no prompt engineering, no model menu. a note can stay just a note — "milk, eggs" fires nothing, ever. the surface stays as simple as the notes app you already live in.</p>
-            <p class="note-quote">"buy mangoes"</p>
+            <p>a note can stay just a note. a note jot reads as a plain list, a reminder or a journal entry is never sent to be answered on its own.</p>
+            <p class="note-quote">"milk, eggs, coffee"</p>
           </div>
           <div class="act-visual">
             <div class="panel">
-              <p class="ph">a plain note. nothing more.</p>
-              <span class="route-note">buy mangoes</span>
-              <p class="route-fine">saved on-device · 0 bytes sent anywhere</p>
+              <p class="ph">a plain list. nothing more.</p>
+              <span class="route-note">milk, eggs, coffee</span>
+              <p class="route-fine">saved. never sent to be answered on its own.</p>
             </div>
           </div>
         </div>
 
-        <!-- act 2: route -->
+        <!-- act 2: sort -->
         <div class="act rv">
           <div class="act-copy">
-            <p class="step">act 02 — route</p>
-            <h3>it reads what you meant</h3>
-            <p>a grocery line and a business idea aren't the same request. jot classifies the intent on your device and applies the right treatment — the right effort, the right output, grounded in live web data where it matters.</p>
+            <p class="step">act 02 · sort</p>
+            <h3>it reads what the note asks for</h3>
+            <p>apple intelligence sorts your notes on your iphone: a question, a task, an idea, something to look up, help choosing what to buy, a journal entry, a plain list or reminder.</p>
           </div>
           <div class="act-visual">
             <div class="panel">
-              <p class="ph">intent detected on-device</p>
-              <span class="route-note">buy mangoes</span>
+              <p class="ph">sorted on your iphone</p>
+              <span class="route-note">how long to boil eggs</span>
               <svg class="route-arrow" width="20" height="26" viewBox="0 0 20 26" aria-hidden="true"><line x1="10" y1="0" x2="10" y2="20"/><path d="M5 15l5 6 5-6" fill="none" stroke="var(--amber)" stroke-width="1.4"/></svg>
               <div class="chips" role="list">
-                <span class="chip hot" role="listitem">shopping</span>
-                <span class="chip" role="listitem">question</span>
-                <span class="chip" role="listitem">business idea</span>
+                <span class="chip hot" role="listitem">question</span>
                 <span class="chip" role="listitem">task</span>
-                <span class="chip" role="listitem">research</span>
-                <span class="chip" role="listitem">journal <span class="lock" aria-label="stays on device">⌂</span></span>
+                <span class="chip" role="listitem">idea</span>
+                <span class="chip" role="listitem">look it up</span>
+                <span class="chip" role="listitem">what to buy</span>
+                <span class="chip" role="listitem">journal <span class="lock" aria-label="never sent on its own">⌂</span></span>
+                <span class="chip" role="listitem">plain list <span class="lock" aria-label="never sent on its own">⌂</span></span>
               </div>
-              <p class="route-fine">journal notes never auto-fire. never leave the device.</p>
+              <p class="route-fine">⌂ never sent to be answered on its own.</p>
             </div>
           </div>
         </div>
 
-        <!-- act 3: deliberate -->
+        <!-- act 3: answer -->
         <div class="act rv">
           <div class="act-copy">
-            <p class="step">act 03 — deliberate</p>
-            <h3>more than one mind on the hard ones</h3>
-            <p>for the decisions that matter, jot convenes a diverse panel that reasons in bounded rounds — then tells you where they agree, where they disagree, and a recommendation with a confidence band. coverage, not false certainty. disagreement is the signal, not a bug.</p>
-            <p class="note-quote">"should i quit and build this?"</p>
+            <p class="step">act 03 · answer</p>
+            <h3>one tap, and it answers</h3>
+            <p>open a note and tap think on this. jot works out what the note is asking for and answers that. ask for three dinner ideas and you get three dinner ideas, not advice about dinner.</p>
+            <p class="more">answers come from apple's models, through apple intelligence and private cloud compute, which apple says uses the note only to answer and does not keep it.</p>
+            <p class="note-quote">"do we get a second dog"</p>
           </div>
           <div class="act-visual">
             <div class="panel">
-              <p class="ph">deliberation · 3 perspectives · bounded rounds</p>
-              <div class="delib">
-                <div class="voice" style="--v:.82"><b>voice a</b>build it — the wedge is real<span class="bar"><i></i></span></div>
-                <div class="voice" style="--v:.74"><b>voice b</b>build, but keep the job<span class="bar"><i></i></span></div>
-                <div class="voice" style="--v:.38"><b>voice c</b>distribution risk first<span class="bar"><i></i></span></div>
-              </div>
-              <div class="synth">
-                <span class="k">agree:</span> the idea is worth testing<br>
-                <span class="k">disagree:</span> timing of the leap<br>
-                <span class="k">recommendation:</span> smallest test first · <span class="k">confidence:</span> medium-high
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- act 4: schedule -->
-        <div class="act rv">
-          <div class="act-copy">
-            <p class="step">act 04 — schedule</p>
-            <h3>a note that runs while you sleep</h3>
-            <p>turn a note into a standing instruction. it runs in the cloud, on schedule, and the analysis is waiting when you wake — on your phone, or on your wrist. this is the line no notes app crosses: from storing thoughts to running them.</p>
-            <p class="note-quote">"check tesla at 8am, deliberation on"</p>
-          </div>
-          <div class="act-visual">
-            <div class="panel">
-              <p class="ph">standing instruction · daily · 8:00 am</p>
-              <div class="night">
-                <div class="track">
-                  <span class="tick" style="left:0%"></span><span class="lbl first" style="left:0%">11 pm · you sleep</span>
-                  <span class="tick on" style="left:52%"></span><span class="lbl" style="left:52%">it runs</span>
-                  <span class="tick on last" style="left:100%"></span><span class="lbl last" style="left:100%">8 am · delivered</span>
-                </div>
-              </div>
+              <p class="ph">think on this · answered by apple's models</p>
               <div class="sched-card">
-                <b>tesla — morning read</b> <span class="tag">· deliberation</span><br>
-                panel convened · agreement + disagreement reported · waiting on your watch
+                <b>do we get a second dog</b><br>
+                Getting a second dog means sharing your time, money, and space, but also doubling the companionship and training work. A second dog would tip the scales if you want a playmate for the first dog or have the extra room and budget, while staying with one would be better if the first dog is older, your schedule is tight, or costs are already high. You could spend this week visiting a shelter or rescue with the first dog to see how they react to another dog and if the daily routine feels manageable.
               </div>
+              <p class="route-fine">the answer apple's models gave this sample note, word for word.</p>
             </div>
           </div>
         </div>
+
+        <!-- act 4: choose -->
+        <div class="act rv">
+          <div class="act-copy">
+            <p class="step">act 04 · choose</p>
+            <h3>it offers. you choose.</h3>
+            <p>when a note asks for something, jot offers to answer it. say always, and from then on notes like it are answered without a tap.</p>
+          </div>
+          <div class="act-visual">
+            <div class="panel">
+              <p class="ph">settings · auto-run notes</p>
+              <div class="chips" role="list">
+                <span class="chip hot" role="listitem">ask each time</span>
+                <span class="chip" role="listitem">always run</span>
+                <span class="chip" role="listitem">never offer</span>
+              </div>
+              <p class="route-fine">jot starts on ask each time. a note leaves only when you say so.</p>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -622,49 +634,50 @@ footer.site .foot-links a:hover{color:var(--text)}
   <section class="sec" id="privacy" aria-labelledby="priv-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>quiet includes your data</p>
-        <h2 id="priv-h" class="rv rv-d1">privacy isn't fine print. <em>it's the design.</em></h2>
-        <p class="lede rv rv-d2">"i'm not comfortable sending my notes to an ai" is the right instinct. jot is built around it.</p>
+        <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>privacy</p>
+        <h2 id="priv-h" class="rv rv-d1">your notes <em>stay yours.</em></h2>
+        <p class="lede rv rv-d2">no account. no ads. no tracking. no analytics. nothing in jot reaches our servers.</p>
       </div>
       <div class="priv-grid">
         <div class="priv rv">
-          <span class="mono-tag">audio</span>
-          <h3>never stored</h3>
-          <p>your voice becomes text on-device and the recording is discarded immediately. there is no audio file to leak, subpoena, or train on — it doesn't exist.</p>
+          <span class="mono-tag">voice</span>
+          <h3>words, not recordings</h3>
+          <p>jot keeps no audio once a note is saved. if you jot with siri, siri handles your words under apple's privacy policy and hands jot the text.</p>
         </div>
         <div class="priv rv rv-d1">
           <span class="mono-tag">notes</span>
-          <h3>local-first</h3>
-          <p>notes live on your device. nothing transits unless you ask for intelligence on a specific note — and you can see exactly when that happens.</p>
+          <h3>in your own iCloud</h3>
+          <p>your notes live on your iphone and sync through your own iCloud, where we cannot read them.</p>
         </div>
         <div class="priv rv rv-d2">
-          <span class="mono-tag">server</span>
-          <h3>ephemeral by design</h3>
-          <p>when a note is processed, the server sees it only long enough to do the work — then the content is deleted. results come back to your device, not a cloud archive.</p>
+          <span class="mono-tag">answers</span>
+          <h3>only when you say so</h3>
+          <p>a note goes to be answered when you tap think on this, when you reply under an answer, or on its own after you choose always run. it goes to apple's private cloud compute, which apple says uses the note only to answer and does not keep it.</p>
         </div>
         <div class="priv rv rv-d3">
-          <span class="mono-tag">journal</span>
-          <h3>the sensitive class stays home</h3>
-          <p>reflections and journal entries never auto-process and never leave the device unless you explicitly say so. some notes are just yours.</p>
+          <span class="mono-tag">links</span>
+          <h3>the note stays put</h3>
+          <p>ask jot to think on a note with a link, and jot opens that page to read its title and description. the note itself is not sent there.</p>
         </div>
       </div>
+      <p class="route-fine rv">the whole of it, in plain words: <a href="privacy.html">the privacy policy</a>.</p>
     </div>
   </section>
 
-  <!-- ================= PRICING ================= -->
-  <section class="sec sec-alt" id="pricing" aria-labelledby="price-h">
+  <!-- ================= PRICE ================= -->
+  <section class="sec sec-alt" id="price" aria-labelledby="price-h">
     <div class="wrap">
       <div class="price-wrap rv">
         <div class="price-main">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>pricing, the calm way</p>
-          <h2 id="price-h">one price. it's a <em>ceiling</em>, not a floor.</h2>
-          <p class="lede">jot runs real work — live web grounding, multi-model deliberation, scheduled runs — and real work costs real compute. so we charge honestly: one fixed monthly price that is a hard cap. heavy month? the price doesn't move. no usage meter to watch, no surprise bill, ever.</p>
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>the price</p>
+          <h2 id="price-h">pay once. <em>no subscription.</em></h2>
+          <p class="lede">jot is a paid download on the app store. no account, no subscription, and no in-app purchases in this version.</p>
         </div>
         <div class="price-side">
-          <div class="price-line"><span class="mono">cap</span><span><strong>the price is the maximum.</strong> it can never bill above itself.</span></div>
-          <div class="price-line"><span class="mono">no meter</span><span>no per-token anxiety, no "you've run out" mid-thought.</span></div>
-          <div class="price-line"><span class="mono">no tricks</span><span>no free tier that quietly throttles the thing you came for.</span></div>
-          <div class="price-line"><span class="mono">soon</span><span>the number is announced at launch — calibrated from real usage, not guessed.</span></div>
+          <div class="price-line"><span class="mono">once</span><span><strong>one payment.</strong> the app store shows the price in your currency.</span></div>
+          <div class="price-line"><span class="mono">no plan</span><span>no subscription, so nothing renews.</span></div>
+          <div class="price-line"><span class="mono">no login</span><span>nothing to sign up for.</span></div>
+          <div class="price-line"><span class="mono">needs</span><span>iOS 17 or later. think on this needs iOS 27 or later with apple intelligence turned on.</span></div>
         </div>
       </div>
     </div>
@@ -674,13 +687,13 @@ footer.site .foot-links a:hover{color:var(--text)}
   <section class="fin" aria-labelledby="fin-h">
     <div class="halo halo-c" aria-hidden="true"></div>
     <div class="wrap">
-      <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>be first in</p>
-      <h2 id="fin-h" class="rv rv-d1">the loud crowd chats. <em>jot works.</em></h2>
-      <p class="lede rv rv-d2">early access opens on testflight soon. quietly, of course.</p>
+      <p class="eyebrow rv"><span class="dot" aria-hidden="true"></span>the whole idea</p>
+      <h2 id="fin-h" class="rv rv-d1">a notebook, <em>not a system.</em></h2>
+      <p class="lede rv rv-d2">no folders to sort, no streaks to keep, no chat window to fill. pin what matters and search the rest.</p>
       <div class="rv rv-d3">
-        <button class="btn btn-amber ea-btn" type="button">get early access</button>
+        <button class="btn btn-amber ea-btn" type="button">coming to the app store</button>
         <div class="ea-note" role="status">
-          <p>testflight invites open soon. no form yet — that wouldn't be very jot. check back here.</p>
+          <p>jot is on its way to the app store. the download link will be here the day it opens.</p>
         </div>
       </div>
     </div>
@@ -691,8 +704,8 @@ footer.site .foot-links a:hover{color:var(--text)}
 <footer class="site">
   <div class="wrap foot">
     <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>jot</a>
-    <p>a personal agent you program with plain notes · built by samarth gupte · © 2026</p>
-    <p>early access soon</p>
+    <p>jot is made by SparQan · © 2026 SparQan LLC</p>
+    <p>coming to the app store</p>
     <p class="foot-links"><a href="privacy.html">privacy</a> · <a href="support.html">support</a> · <a href="terms.html">terms</a></p>
   </div>
 </footer>
@@ -702,7 +715,7 @@ footer.site .foot-links a:hover{color:var(--text)}
   "use strict";
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- early access reveal ---------- */
+  /* ---------- "coming to the app store" note ---------- */
   var heroNote = document.querySelector(".hero .ea-note");
   document.querySelectorAll(".ea-btn").forEach(function(btn){
     btn.setAttribute("aria-expanded","false");
@@ -751,26 +764,19 @@ footer.site .foot-links a:hover{color:var(--text)}
   var rl = [document.getElementById("r1"),document.getElementById("r2"),document.getElementById("r3")];
 
   var demos = [
-    { note:"buy mangoes",
-      title:"in season near you · web-grounded",
+    { note:"how long to boil eggs",
+      title:"answered by apple's models",
       lines:[
-        "<strong>ataulfo</strong> — peak sweetness this week · central market",
-        "<strong>kent</strong> — best value right now · h-e-b",
-        "<strong>alphonso</strong> — short import window · order ahead"
+        "Boiling eggs takes 6 to 7 minutes for a soft yolk and 10 to 12 minutes for a firm yolk, starting from when the water reaches a boil.",
+        "Lower the eggs gently into the boiling water.",
+        "Keep the heat at a steady simmer."
       ]},
-    { note:"should i quit and build this?",
-      title:"feasibility read · deliberation",
+    { note:"groceries for tacos",
+      title:"answered by apple's models",
       lines:[
-        "<strong>agree:</strong> the wedge is real, market is reachable",
-        "<strong>disagree:</strong> timing of the leap — 2 of 3 say not yet",
-        "<strong>smallest test:</strong> landing page + 20 interviews · confidence: medium-high"
-      ]},
-    { note:"check tesla at 8am, deliberation on",
-      title:"scheduled · runs daily while you sleep",
-      lines:[
-        "<strong>standing instruction</strong> — cloud run, 8:00 am",
-        "<strong>panel convened</strong> — agreement + disagreement reported",
-        "<strong>delivered</strong> — waiting on your phone and your watch"
+        "Corn or flour tortillas: the base for holding the fillings.",
+        "Ground beef, shredded chicken, or black beans: the protein to make the tacos filling.",
+        "Shredded lettuce and diced tomatoes: fresh toppings for crunch and color."
       ]}
   ];
 
@@ -820,7 +826,7 @@ footer.site .foot-links a:hover{color:var(--text)}
     typedEl.textContent = demos[0].note;
     setResult(demos[0]);
     resultEl.classList.add("show");
-    stateEl.textContent = "done";
+    stateEl.textContent = "answered";
     rec.style.opacity = "0.4";
     return;
   }
@@ -852,16 +858,16 @@ footer.site .foot-links a:hover{color:var(--text)}
       targetAmp = 0.06;
       caret.classList.add("on");
       rec.classList.remove("pulse"); rec.style.opacity = "0.35";
-      stateEl.textContent = "transcribing on-device";
+      stateEl.textContent = "written down on your iphone";
     }else if(p==="think"){
       caret.classList.remove("on");
       pdot.classList.add("think");
-      stateEl.textContent = "reading intent";
+      stateEl.textContent = "you tap think on this";
       setResult(demos[demoIdx]);
     }else if(p==="reveal"){
       pdot.classList.remove("think");
       resultEl.classList.add("show");
-      stateEl.textContent = "done";
+      stateEl.textContent = "answered";
     }else if(p==="fade"){
       stage.style.opacity = "0.35";
     }
